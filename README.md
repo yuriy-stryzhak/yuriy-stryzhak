@@ -1,4 +1,4 @@
-## 👋 Hey there! I'm Yuriy Stryzhak
+## 👋 Hey there! I'm Yuriy
 
 ### Web Developer & Digital Craftsman
 
