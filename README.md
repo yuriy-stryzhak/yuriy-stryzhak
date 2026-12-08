@@ -1,11 +1,13 @@
-## 👋 Hey, I'm Yuriy!
+## 👋 Hey there! I'm Yuriy Stryzhak
 
-I'm a Frontend Developer with 4+ years of experience
-building modern and user-friendly web applications.
+### Web Developer & Digital Craftsman
 
-- 🚀 Specialized in Vue.js, React, and TypeScript.
-- 🤖 Passionate about AI-assisted development and modern workflows.
-- 💡 Focused on clean code, performance, and great user experience.
+I turn ideas into digital experiences, build things for the web, and explore new ways to make technology work smarter.
 
-Currently exploring new ways to build products
-faster and smarter with AI.
+🤖 Exploring AI-powered development and emerging technologies.
+
+💡 Passionate about creative problem-solving and building useful things.
+
+🌱 Always curious. Always building. Always learning.
+
+**Code. Create. Experiment. Repeat.**
