@@ -1,6 +1,10 @@
-## 👋 Hey there! I'm Yuriy
-
-### Web Developer & Digital Craftsman
+<p align="center">
+  <img
+    src="./assets/profile-banner.png"
+    alt="Yuriy - Web Developer & Digital Craftsman"
+    width="100%"
+  />
+</p>
 
 I turn ideas into digital experiences, build things for the web, and explore new ways to make technology work smarter.
 
@@ -9,10 +13,6 @@ I turn ideas into digital experiences, build things for the web, and explore new
 💡 Passionate about creative problem-solving and building useful things.
 
 🌱 Always curious. Always building. Always learning.
-
-**Code. Create. Experiment. Repeat.**
-
-
 
 
 ### My stack and tools:
