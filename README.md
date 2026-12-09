@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="./assets/profile-banner.png"
+    src="./assets/profile-banner.webp"
     alt="Yuriy - Web Developer & Digital Craftsman"
     width="100%"
   />
