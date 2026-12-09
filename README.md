@@ -62,9 +62,19 @@ Frontend Developer specializing in Vue.js and React. Building modern, scalable w
 
 #### My GitHub Stats:
 
-<p>
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=yuriy-stryzhak&show_icons=true&hide_border=true&bg_color=1c1917&title_color=ef4444&icon_color=ef4444&text_color=ffffff" />
-  <a href="http://www.github.com/yuriy-stryzhak"><img src="https://github-readme-streak-stats.herokuapp.com/?user=yuriy-stryzhak&stroke=ffffff&background=1c1917&ring=ef4444&fire=ef4444&currStreakNum=ffffff&currStreakLabel=ef4444&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=yuriy-stryzhak&layout=compact&hide_border=true&bg_color=1c1917&title_color=ef4444&text_color=ffffff" />
+<p align="center">
+  <img src="https://yourinsights.vercel.app/api/insight?username=yuriy-stryzhak&theme=github_dark&graph=false&languages=true&streak=true&stats=true&header=false&summary=false&profile=false" alt="GitHub Insights" />
 </p>
+
+<div align=center> 
+<img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&size=30&center=true&vCenter=true&width=1000&height=50&lines=Fun+Facts:+;Love+joking,+got+a+great+sense+of+humor.+;" alt="Fun Facts" /> 
+</div>
+
+<br>
+
+<div align="center">
+  <a href="https://u8views.com/github/yuriy-stryzhak">
+    <img src="https://u8views.com/api/v1/github/profiles/60847477/views/day-week-month-total-count.svg" alt="Profile Views" />
+  </a>
+</div>
 
