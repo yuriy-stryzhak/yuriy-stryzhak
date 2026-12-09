@@ -5,7 +5,7 @@
     width="100%"
   />
 </p>
-
+<br>
 Frontend Developer specializing in Vue.js and React. Building modern, scalable web applications with a strong focus on user experience, clean architecture, and AI-powered development.
 
 🤖 Exploring AI-powered development and emerging technologies.
@@ -13,7 +13,7 @@ Frontend Developer specializing in Vue.js and React. Building modern, scalable w
 💡 Passionate about creative problem-solving and building useful things.
 
 🌱 Always curious. Always building. Always learning.
-
+<br>
 
 #### My stack and tools:
 
@@ -59,7 +59,7 @@ Frontend Developer specializing in Vue.js and React. Building modern, scalable w
     <td align="center"><img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" width="50" height="50" alt="CanvasJS"/></td>
   </tr>
 </table>
-
+<br>
 #### My GitHub Stats:
 
 <p align="center">
@@ -73,8 +73,7 @@ Frontend Developer specializing in Vue.js and React. Building modern, scalable w
 <br>
 
 <div align="center">
-  <a href="https://u8views.com/github/yuriy-stryzhak">
-    <img src="https://u8views.com/api/v1/github/profiles/60847477/views/day-week-month-total-count.svg" alt="Profile Views" />
-  </a>
+  <a href="https://u8views.com/github/yuriy-stryzhak"><img src="https://u8views.com/api/v1/github/profiles/60847477/views/day-week-month-total-count.svg"></a>
 </div>
 
+<br>
