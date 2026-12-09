@@ -63,8 +63,8 @@ Frontend Developer specializing in Vue.js and React. Building modern, scalable w
 ### My GitHub Stats
 
 <p>
-  <a href="http://www.github.com/yuriy-stryzhak"><img src="https://github-readme-streak-stats.herokuapp.com/?user=yuriy-stryzhak&stroke=ffffff&background=1c1917&ring=ef4444&fire=ef4444&currStreakNum=ffffff&currStreakLabel=ef4444&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
   <img height="180em" src="https://github-stats-extended.vercel.app/api?username=yuriy-stryzhak&show_icons=true&hide_border=true&bg_color=1c1917&title_color=ef4444&icon_color=ef4444&text_color=ffffff" />
+  <a href="http://www.github.com/yuriy-stryzhak"><img src="https://github-readme-streak-stats.herokuapp.com/?user=yuriy-stryzhak&stroke=ffffff&background=1c1917&ring=ef4444&fire=ef4444&currStreakNum=ffffff&currStreakLabel=ef4444&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
   <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=yuriy-stryzhak&layout=compact&hide_border=true&bg_color=1c1917&title_color=ef4444&text_color=ffffff" />
 </p>
 
