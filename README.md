@@ -6,7 +6,7 @@
   />
 </p>
 
-I turn ideas into digital experiences, build things for the web, and explore new ways to make technology work smarter.
+Frontend Developer specializing in Vue.js and React. Building modern, scalable web applications with a strong focus on user experience, clean architecture, and AI-powered development.
 
 🤖 Exploring AI-powered development and emerging technologies.
 
