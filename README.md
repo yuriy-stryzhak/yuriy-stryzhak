@@ -15,7 +15,7 @@ Frontend Developer specializing in Vue.js and React. Building modern, scalable w
 🌱 Always curious. Always building. Always learning.
 
 
-### My stack and tools:
+#### My stack and tools:
 
 <table border="1" cellpadding="12" cellspacing="0">
   <tr>
@@ -60,7 +60,7 @@ Frontend Developer specializing in Vue.js and React. Building modern, scalable w
   </tr>
 </table>
 
-### My GitHub Stats
+#### My GitHub Stats:
 
 <p>
   <img height="180em" src="https://github-stats-extended.vercel.app/api?username=yuriy-stryzhak&show_icons=true&hide_border=true&bg_color=1c1917&title_color=ef4444&icon_color=ef4444&text_color=ffffff" />
