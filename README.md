@@ -5,7 +5,7 @@
     width="100%"
   />
 </p>
-<br>
+
 Frontend Developer specializing in Vue.js and React. Building modern, scalable web applications with a strong focus on user experience, clean architecture, and AI-powered development.
 
 🤖 Exploring AI-powered development and emerging technologies.
@@ -14,7 +14,7 @@ Frontend Developer specializing in Vue.js and React. Building modern, scalable w
 
 🌱 Always curious. Always building. Always learning.
 <br>
-
+<br>
 #### My stack and tools:
 
 <table border="1" cellpadding="12" cellspacing="0">
@@ -60,6 +60,7 @@ Frontend Developer specializing in Vue.js and React. Building modern, scalable w
   </tr>
 </table>
 <br>
+
 #### My GitHub Stats:
 
 <p align="center">
